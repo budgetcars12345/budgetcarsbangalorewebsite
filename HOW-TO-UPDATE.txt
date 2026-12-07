@@ -1,0 +1,18 @@
+HOW TO UPDATE THE WEBSITE BY HAND
+=================================
+FRESH ARRIVALS (index.html, section id="buy")
+  Add a car   : copy one whole <article class="card"> ... </article> block,
+                paste it ABOVE the others (top = shown first), change the text.
+  Remove a car: delete that block (from its "CAR n" comment to </article>).
+  Photos      : upload to images/cars/ and list each as
+                <img src="images/cars/NAME.jpg" alt="..." />
+                1 photo = no arrows; 2+ photos = arrows + dots automatically.
+  Automatic   : Get Quote + Share WhatsApp links (use car name, year, price),
+                arrows, dots, and "Load more" after 8 cars.
+                Keep class="quote", class="icons" and class="dots" as is.
+
+SOLD CARS (sold-cars.js)
+  Add/remove a line like { name: "Maruti Zen", year: "2003", color: "#c0392b", images: [] },
+
+Other files: styles.css = design, script.js = behaviour (no need to edit daily).
+Then commit to GitHub; Hostinger deploys it.
