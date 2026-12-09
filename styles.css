@@ -2141,3 +2141,32 @@ a.yt-play {
 .tc-intro {
   border-bottom: 0;
 }
+
+/* ===== responsive fix for Fresh Arrivals cards ===== */
+.cards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.card,
+.card .photo,
+.card .spec-row,
+.card .specs {
+  min-width: 0;
+}
+.card .specs {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1200px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
